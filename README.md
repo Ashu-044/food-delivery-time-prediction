@@ -223,7 +223,7 @@ python app/app.py
 ## 🌐 Live Demo
 
 🚀 **Try the App:**  
-https://food-delivery-time-prediction-bqsatnt7x9vmshrxkpzx5x.streamlit.app/
+[https://food-delivery-time-prediction-bqsatnt7x9vmshrxkpzx5x.streamlit.app/](https://food-delivery-time-prediction-mfgbrod6qhl7pn3hrceio5.streamlit.app/)
 
 ---
 
